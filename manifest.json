@@ -1,0 +1,28 @@
+{
+  "slug": "tiktok-ad-affiliate-attribution-de-duplicato",
+  "name": "TikTok Ad-Affiliate Attribution De-Duplicator",
+  "platform": "tiktok",
+  "niche": "TikTok Shop & TikTok for Business • Ad Spend & Affiliate Attribution",
+  "pitch_summary": "Prevents margin erosion by identifying orders double-charged with both a TikTok Ad CPA and an Affiliate Commission, saving brands up to 18% in redundant marketing spend. It automatically adjusts Ads Manager bids in real-time when organic affiliate velocity provides sufficient coverage for specific SKUs.",
+  "price_display": "$149/mo",
+  "actions": [
+    "detect_attribution_overlap",
+    "calculate_blended_cpa_floor",
+    "sync_ad_spend_efficiency"
+  ],
+  "sample_payload": {
+    "order_id": "584930221",
+    "ad_click_id": "tt_ads_99201",
+    "affiliate_id": "creator_vibe_77",
+    "affiliate_commission_usd": 4.5,
+    "ad_spend_on_conversion": 3.2,
+    "product_gross_margin": 12.0,
+    "is_redundant_spend": true
+  },
+  "scopes": [
+    "ads.management",
+    "shop.order.read",
+    "shop.affiliate.read"
+  ],
+  "payment_url": "https://buy.stripe.com/00w4gB53X2hQd4wawj9N03b"
+}
